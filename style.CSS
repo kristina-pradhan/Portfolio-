@@ -68,32 +68,7 @@ header{
    NAVBAR
 ========================== */
 
-.nav-bar ul {
-    display: flex;
-    list-style: none;
-    gap: 35px;
-    margin: 0;
-    padding: 0;
-}
 
-.nav-bar a {
-    text-decoration: none;
-    color: var(--text);
-    font-size: 17px;
-    font-weight: 500;
-    position: relative;
-    transition: color 0.3s ease;
-}
-
-
-
-.nav-bar a:hover {
-    color: var(--primary);
-}
-
-.nav-bar a:hover::after {
-    width: 100%;
-}
 
 /* ==========================
    HERO
@@ -323,7 +298,7 @@ header{
 
 }
 
-/* ==========================
+/*
    PROJECTS
 ========================== */
 
